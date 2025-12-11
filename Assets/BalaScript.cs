@@ -27,6 +27,7 @@ public class BalaScript : MonoBehaviour
         }
         else
         {
+            Debug.Log(collision.gameObject.name);
             Destroy(gameObject);
         }
     }

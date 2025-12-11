@@ -1,5 +1,6 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
+using System.Threading.Tasks;
 using UnityEngine;
 
 public class RaycastDisparo : MonoBehaviour
@@ -10,7 +11,7 @@ public class RaycastDisparo : MonoBehaviour
     public string raycastInfo;
     [SerializeField] DisparoManagerScript disparoScript;
     [SerializeField] float cooldown = 0;
-    [SerializeField] bool Incooldown;
+    [SerializeField] bool InCooldown;
 
     // Start is called before the first frame update
     void Start()
@@ -35,10 +36,12 @@ public class RaycastDisparo : MonoBehaviour
         {
             estaTocando = false;
         }
-        if (estaTocando == true && raycastInfo == "Player")
+        if (estaTocando == true && raycastInfo == "Player" && !disparoScript.inCooldown)
         {
             disparoScript.GenerateBall();
+            StartCoroutine(disparoScript.CooldownTime());
         }
+
     }
     void OnDrawGizmos()
     {

@@ -6,9 +6,9 @@ public class DisparoManagerScript : MonoBehaviour
 {
     [SerializeField] GameObject bala;
     [SerializeField] GameObject canion;
-    [SerializeField] float cooldown;
+    public float cooldown;
     [SerializeField] float force;
-    bool inCooldown = false;
+    public bool inCooldown = false;
     // Start is called before the first frame update
     void Start()
     {
@@ -27,7 +27,6 @@ public class DisparoManagerScript : MonoBehaviour
     public IEnumerator CooldownTime()
     {
         inCooldown = true;
-        GenerateBall();
         yield return new WaitForSeconds(cooldown);
         inCooldown = false;
     }
