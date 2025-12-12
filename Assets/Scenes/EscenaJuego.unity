@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 1
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0.4366757, g: 0.48427194, b: 0.5645252, a: 1}
+  m_IndirectSpecularColor: {r: 0.43667564, g: 0.48427135, b: 0.5645232, a: 1}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -1578,7 +1578,7 @@ Light:
   serializedVersion: 8
   m_Type: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 0.57
+  m_Intensity: 0.36
   m_Range: 10
   m_SpotAngle: 30
   m_CookieSize: 10
@@ -1803,7 +1803,6 @@ GameObject:
   - component: {fileID: 1615220844}
   - component: {fileID: 1615220843}
   - component: {fileID: 1615220842}
-  - component: {fileID: 1615220841}
   m_Layer: 0
   m_Name: luz art
   m_TagString: Untagged
@@ -1825,18 +1824,6 @@ Transform:
   m_Father: {fileID: 1671540269}
   m_RootOrder: 6
   m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
---- !u!114 &1615220841
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1615220839}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: edec588a854ac424ab7cceccdfcef507, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!136 &1615220842
 CapsuleCollider:
   m_ObjectHideFlags: 0
